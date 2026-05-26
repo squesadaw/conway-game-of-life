@@ -4,7 +4,7 @@ Implementación del **Juego de la Vida de Conway** desarrollada en Python como p
 
 Este proyecto incluye:
 
-- Implementación orientada a objetos del Juego de la Vida.
+- Implementación orientada a objetos del Juego de la Vida de Conway.
 - Versión secuencial en Python.
 - Versión acelerada con Numba.
 - Visualización estática y animada.
